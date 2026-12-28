@@ -1,3 +1,5 @@
+> *this readme file is still under construction*
+
 # Direct Index Sorting Algorithm
 
 The Direct Index Sorting algorithm works by looking at the number at the first index, and than it will loop over the entire array. For every time we see that our first index number, is larger than the next number, we increase a counter.
